@@ -6,7 +6,7 @@
 
     Try changing "table" to "view" below
 */
-
+--uma alteracao de teste
 {{ config(materialized='table') }}
 
 with source_data as (
